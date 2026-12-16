@@ -82,6 +82,7 @@
     "@types/react": "^19.1.13",
     "@types/react-body-classname": "^1.1.10",
     "@types/rss": "^0.0.32",
+    "next": "^16.5.2",
     "typescript": "^5.9.2"
   },
   "publishConfig": {
